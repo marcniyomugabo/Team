@@ -1,0 +1,50 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "quote": "Developer Alliance moved us from concept to launch in record time while keeping every stakeholder aligned.",
+      "name": "Claire Niyonsaba",
+      "role": "Founder, Kivu Pay",
+      "avatar": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=200&q=80",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "quote": "Their design system overhaul cut our release cycles by half and finally made the product feel premium.",
+      "name": "Michael Uwimana",
+      "role": "Head of Product, HealthNet",
+      "avatar": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=200&q=80",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "quote": "We treat them like an extension of our team—they own outcomes, not just deliverables.",
+      "name": "Sandrine Umutoni",
+      "role": "COO, AgroLink",
+      "avatar": "https://images.unsplash.com/photo-1525130413817-d45c1d127c42?auto=format&fit=crop&w=200&q=80",
+      "rating": 4
+    }
+  ],
+  "partners": [
+    {
+      "id": 1,
+      "name": "TechBridge",
+      "logo": "https://dummyimage.com/160x60/111827/ffffff&text=TechBridge"
+    },
+    {
+      "id": 2,
+      "name": "PayFlow",
+      "logo": "https://dummyimage.com/160x60/0f172a/ffffff&text=PayFlow"
+    },
+    {
+      "id": 3,
+      "name": "CloudRwanda",
+      "logo": "https://dummyimage.com/160x60/111827/ffffff&text=CloudRwanda"
+    },
+    {
+      "id": 4,
+      "name": "MedEase",
+      "logo": "https://dummyimage.com/160x60/111827/ffffff&text=MedEase"
+    }
+  ]
+}

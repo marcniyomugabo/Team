@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Olivier IRASUBIZA",
+    "role": "Full Stack Developer & CEO",
+    "description": "Expert in React, Node.js, and cloud architecture. Leads development teams and technical strategy.",
+    "image": "/image/olivier.jpg",
+    "phone": "+250 739 617 425"
+  },
+  {
+    "id": 2,
+    "name": "Jean De Dieu IRANZI",
+    "role": "Frontend Developer",
+    "description": "Specializes in modern design and responsive web development with cutting-edge frameworks.",
+    "image": "/image/jean.jpg",
+    "phone": "+250 788 000 222"
+  },
+  {
+    "id": 3,
+    "name": "Marc NIYOMUGABON",
+    "role": "Backend Developer",
+    "description": "Database architect and API specialist with expertise in scalable server solutions.",
+    "image": "/image/marc.png",
+    "phone": "+250 788 000 333"
+  },
+  {
+    "id": 4,
+    "name": "Peace MUTONI",
+    "role": "Analyst",
+    "description": "Creative analyst focused on user experience and brand identity across digital platforms.",
+    "image": "/image/peace.jpg",
+    "phone": "+250 788 000 444"
+  },
+  {
+    "id": 5,
+    "name": "Obed NIYONSHUTI",
+    "role": "Graphic Designer",
+    "description": "Creates visual identities, marketing collateral, and digital illustrations for every touchpoint.",
+    "image": "/image/obed.png",
+    "phone": "+250 788 000 555"
+  },
+  {
+    "id": 6,
+    "name": "Bonheur NSHUTI",
+    "role": "Embedded Systems Engineer",
+    "description": "Designs firmware and board-level integrations for IoT devices with reliable communication across the stack.",
+    "image": "/image/obed.png",
+    "phone": "+250 788 000 555"
+  }
+]

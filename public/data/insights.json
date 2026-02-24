@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Why multi-tenant architectures matter for African SaaS",
+    "category": "Engineering",
+    "excerpt": "Design lessons from launching region-ready platforms that adapt to compliance, currency, and connectivity constraints.",
+    "date": "2025-12-01",
+    "readTime": "6 min",
+    "author": "Olivier IRASUBIZA"
+  },
+  {
+    "id": 2,
+    "title": "Faster go-to-market with shared design systems",
+    "category": "Design",
+    "excerpt": "How a living UI kit keeps marketing sites and dashboards visually aligned without slowing delivery teams.",
+    "date": "2025-11-12",
+    "readTime": "5 min",
+    "author": "Peace MUTONI"
+  },
+  {
+    "id": 3,
+    "title": "Securing fintech APIs beyond OAuth",
+    "category": "Security",
+    "excerpt": "Practical hardening tips learned while operating high-volume payment integrations across East Africa.",
+    "date": "2025-10-27",
+    "readTime": "8 min",
+    "author": "Marc NIYOMUGABON"
+  }
+]

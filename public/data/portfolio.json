@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Platform",
+    "category": "Web Development",
+    "description": "Modern online shopping experience with payment integration and inventory management.",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "client": "FashionHub",
+    "year": "2024",
+    "challenge": "Launch a high-converting storefront that handles seasonal spikes without degrading UX.",
+    "solution": "Implemented a headless architecture with React storefront, Node.js APIs, and optimized caching for fast loads.",
+    "results": [
+      "35% uplift in conversion",
+      "<2.2s average page load",
+      "24/7 uptime during launches"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1515165562835-c4c1bfa1c34b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Business Dashboard",
+    "category": "Web Application",
+    "description": "Analytics dashboard for tracking business metrics and generating reports.",
+    "image": "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Vue.js", "Python", "PostgreSQL"],
+    "client": "Northwind Ops",
+    "year": "2023",
+    "challenge": "Give executives a real-time view of KPIs consolidated from five siloed systems.",
+    "solution": "Delivered a Vue.js SPA backed by a Python ETL service with scheduled data hydration into PostgreSQL.",
+    "results": [
+      "Saved 12 hrs/week of manual reporting",
+      "Single source of truth for 40+ KPIs"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Mobile Banking App",
+    "category": "Mobile Development",
+    "description": "Secure banking application with biometric authentication and real-time transactions.",
+    "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=900&q=80",
+    "tags": ["React Native", "Firebase", "Node.js"],
+    "client": "Global Bank",
+    "year": "2024",
+    "challenge": "Ship a mobile-first experience with instant balance updates and biometric auth.",
+    "solution": "Built a React Native app with Firebase push messaging and hardened Node APIs with JWT + device trust.",
+    "results": [
+      "4.8★ store rating",
+      "200k+ monthly active users"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1508873699372-7aeab60b44ab?auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "SaaS Platform",
+    "category": "Web Application",
+    "description": "Subscription-based platform with user management and billing integration.",
+    "image": "https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Next.js", "Stripe", "AWS"],
+    "client": "LaunchPad",
+    "year": "2023",
+    "challenge": "Unify onboarding, billing, and admin tooling into one cohesive SaaS suite.",
+    "solution": "Developed a multi-tenant Next.js app with Stripe Billing, role-based access, and AWS Fargate hosting.",
+    "results": [
+      "Onboarded 500+ teams in 6 months",
+      "0 downtime releases via blue/green"
+    ],
+    "gallery": []
+  },
+  {
+    "id": 5,
+    "title": "Restaurant Website",
+    "category": "Web Design",
+    "description": "Elegant restaurant website with online ordering and reservation system.",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80",
+    "tags": ["HTML5", "CSS3", "JavaScript"],
+    "client": "Gourmet District",
+    "year": "2022",
+    "challenge": "Modernize digital presence and increase table bookings.",
+    "solution": "Crafted an appetizing design system with real-time reservation widget and POS-integrated ordering.",
+    "results": [
+      "+42% reservations",
+      "Menu updates in under 2 minutes"
+    ],
+    "gallery": []
+  },
+  {
+    "id": 6,
+    "title": "Fitness Tracker",
+    "category": "Mobile App",
+    "description": "Health and fitness tracking app with workout plans and progress monitoring.",
+    "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Flutter", "Firebase", "Dart"],
+    "client": "FitQuest",
+    "year": "2024",
+    "challenge": "Deliver personalized workout plans while syncing with wearable data.",
+    "solution": "Built a Flutter app with Firebase auth, Firestore programs, and Google Fit integrations.",
+    "results": [
+      "Avg. session length 18 min",
+      "Churn reduced by 27%"
+    ],
+    "gallery": []
+  }
+]

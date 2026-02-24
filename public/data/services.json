@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "tag": "Service",
+    "title": "Web Development",
+    "description": "Fast, responsive, and accessible websites delivered with modern frontend ecosystems and performant rendering strategies.",
+    "meta": "React · Vue.js · Next.js · Tailwind CSS · JavaScript",
+    "category": "development"
+  },
+  {
+    "id": 2,
+    "tag": "Service",
+    "title": "Web Applications",
+    "description": "Scalable SaaS platforms and workflow applications with real-time UI, secure APIs, and high-performance backend logic.",
+    "meta": "React · Vue.js · Node.js · PHP · Laravel · PostgreSQL · JavaScript",
+    "category": "development"
+  },
+  {
+    "id": 3,
+    "tag": "Service",
+    "title": "UX/UI Design",
+    "description": "Human-centered design processes delivering data-informed interfaces, prototypes, and production-ready UI architecture.",
+    "meta": "Figma · FigJam · Zeplin",
+    "category": "design"
+  },
+  {
+    "id": 4,
+    "tag": "Service",
+    "title": "Mobile Development",
+    "description": "Cross-platform and native mobile applications designed for efficiency, offline reliability, and smooth store distribution.",
+    "meta": "React Native · Flutter · Dart · Swift · JavaScript",
+    "category": "development"
+  },
+  {
+    "id": 5,
+    "tag": "Service",
+    "title": "System Development",
+    "description": "High-reliability backend systems and internal tools that automate business logic, integrate services, and process data at scale.",
+    "meta": "Node.js · PHP · Laravel · Python · C · C++ · RabbitMQ",
+    "category": "backend"
+  },
+  {
+    "id": 6,
+    "tag": "Service",
+    "title": "System Architecture",
+    "description": "End-to-end architectural planning delivering secure, scalable, and resilient infrastructures across cloud and hybrid environments.",
+    "meta": "AWS · Kubernetes · Terraform · C · C++",
+    "category": "infrastructure"
+  },
+  {
+    "id": 7,
+    "tag": "Service",
+    "title": "Security Software Development",
+    "description": "Security-oriented engineering guided by threat modeling, code hardening, automated scanning, and compliance enforcement.",
+    "meta": "OWASP · Snyk · SonarQube · C · C++",
+    "category": "security"
+  },
+  {
+    "id": 8,
+    "tag": "Service",
+    "title": "Blog & Content Platforms",
+    "description": "Custom content platforms with modular CMS backends, tailored templates, and SEO-first publishing workflows.",
+    "meta": "Headless CMS · PHP · Laravel · GraphQL · Markdown",
+    "category": "content"
+  },
+  {
+    "id": 9,
+    "tag": "Service",
+    "title": "Brand & Graphic Design",
+    "description": "Complete visual identity systems, including logos, brand guidelines, product visuals, and marketing asset creation.",
+    "meta": "Adobe CC · Figma · Blender",
+    "category": "design"
+  },
+  {
+    "id": 10,
+    "tag": "Service",
+    "title": "Digital Marketing & SEO",
+    "description": "Search-focused and conversion-driven campaigns aligned with analytics insights, paid media optimization, and funnel testing.",
+    "meta": "Google Analytics · SEMrush · Meta Ads",
+    "category": "marketing"
+  },
+  {
+    "id": 11,
+    "tag": "Service",
+    "title": "Game Development",
+    "description": "Cross-platform game experiences engineered with optimized performance, interactive mechanics, and immersive player flows.",
+    "meta": "Unity · Unreal Engine · C++ · WebGL",
+    "category": "gaming"
+  },
+  {
+    "id": 12,
+    "tag": "Service",
+    "title": "Machine Learning & Data Intelligence",
+    "description": "Predictive models, automated data pipelines, and intelligent systems built around statistical learning and neural architectures.",
+    "meta": "Python · TensorFlow · PyTorch · Scikit-learn · C++",
+    "category": "data"
+  }
+]
